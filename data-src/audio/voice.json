@@ -1,0 +1,8 @@
+{
+  "name": "Mohammed - Deep Arabic Narrator",
+  "provider": "ElevenLabs",
+  "model": "Eleven v4",
+  "settings": "stability 50, similarity 75",
+  "recordedAt": "2026-12-05",
+  "note": "Synthetic speech chosen by the product owner on 2026-12-05. Pronunciation has not been reviewed by a qualified reader."
+}

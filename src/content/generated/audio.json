@@ -1,0 +1,2128 @@
+{
+ "voice": {
+  "name": "Mohammed - Deep Arabic Narrator",
+  "provider": "ElevenLabs",
+  "model": "Eleven v4",
+  "settings": "stability 50, similarity 75",
+  "recordedAt": "2026-12-05",
+  "note": "Synthetic speech chosen by the product owner on 2026-12-05. Pronunciation has not been reviewed by a qualified reader."
+ },
+ "tracks": {
+  "1": {
+   "file": "audio/hadith/01.mp3",
+   "durationMs": 28918,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 5660
+    },
+    {
+     "segment": 1,
+     "startMs": 5930,
+     "endMs": 9820
+    },
+    {
+     "segment": 2,
+     "startMs": 10040,
+     "endMs": 12350
+    },
+    {
+     "segment": 3,
+     "startMs": 12560,
+     "endMs": 15020
+    },
+    {
+     "segment": 4,
+     "startMs": 15330,
+     "endMs": 20910
+    },
+    {
+     "segment": 5,
+     "startMs": 21190,
+     "endMs": 26010
+    },
+    {
+     "segment": 6,
+     "startMs": 26140,
+     "endMs": 28720
+    }
+   ]
+  },
+  "2": {
+   "file": "audio/hadith/02.mp3",
+   "durationMs": 106841,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 2690
+    },
+    {
+     "segment": 1,
+     "startMs": 2880,
+     "endMs": 7920
+    },
+    {
+     "segment": 2,
+     "startMs": 8010,
+     "endMs": 13570
+    },
+    {
+     "segment": 3,
+     "startMs": 13760,
+     "endMs": 15830
+    },
+    {
+     "segment": 4,
+     "startMs": 15990,
+     "endMs": 18160
+    },
+    {
+     "segment": 5,
+     "startMs": 18270,
+     "endMs": 18530
+    },
+    {
+     "segment": 6,
+     "startMs": 18530,
+     "endMs": 24350
+    },
+    {
+     "segment": 7,
+     "startMs": 24440,
+     "endMs": 27390
+    },
+    {
+     "segment": 8,
+     "startMs": 27540,
+     "endMs": 28580
+    },
+    {
+     "segment": 9,
+     "startMs": 28700,
+     "endMs": 33630
+    },
+    {
+     "segment": 10,
+     "startMs": 33770,
+     "endMs": 39910
+    },
+    {
+     "segment": 11,
+     "startMs": 40050,
+     "endMs": 42640
+    },
+    {
+     "segment": 12,
+     "startMs": 42710,
+     "endMs": 44190
+    },
+    {
+     "segment": 13,
+     "startMs": 44210,
+     "endMs": 49090
+    },
+    {
+     "segment": 14,
+     "startMs": 49260,
+     "endMs": 54800
+    },
+    {
+     "segment": 15,
+     "startMs": 55000,
+     "endMs": 55620
+    },
+    {
+     "segment": 16,
+     "startMs": 55710,
+     "endMs": 64040
+    },
+    {
+     "segment": 17,
+     "startMs": 64370,
+     "endMs": 66720
+    },
+    {
+     "segment": 18,
+     "startMs": 66830,
+     "endMs": 69540
+    },
+    {
+     "segment": 19,
+     "startMs": 69610,
+     "endMs": 72080
+    },
+    {
+     "segment": 20,
+     "startMs": 72260,
+     "endMs": 75200
+    },
+    {
+     "segment": 21,
+     "startMs": 75480,
+     "endMs": 77850
+    },
+    {
+     "segment": 22,
+     "startMs": 78120,
+     "endMs": 81710
+    },
+    {
+     "segment": 23,
+     "startMs": 82020,
+     "endMs": 84660
+    },
+    {
+     "segment": 24,
+     "startMs": 84920,
+     "endMs": 87600
+    },
+    {
+     "segment": 25,
+     "startMs": 87670,
+     "endMs": 94520
+    },
+    {
+     "segment": 26,
+     "startMs": 94640,
+     "endMs": 97020
+    },
+    {
+     "segment": 27,
+     "startMs": 97140,
+     "endMs": 100240
+    },
+    {
+     "segment": 28,
+     "startMs": 100350,
+     "endMs": 102310
+    },
+    {
+     "segment": 29,
+     "startMs": 102530,
+     "endMs": 106810
+    }
+   ]
+  },
+  "3": {
+   "file": "audio/hadith/03.mp3",
+   "durationMs": 24529,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 5880
+    },
+    {
+     "segment": 1,
+     "startMs": 6180,
+     "endMs": 10070
+    },
+    {
+     "segment": 2,
+     "startMs": 10290,
+     "endMs": 12490
+    },
+    {
+     "segment": 3,
+     "startMs": 12740,
+     "endMs": 18150
+    },
+    {
+     "segment": 4,
+     "startMs": 18390,
+     "endMs": 21490
+    },
+    {
+     "segment": 5,
+     "startMs": 21650,
+     "endMs": 24529
+    }
+   ]
+  },
+  "4": {
+   "file": "audio/hadith/04.mp3",
+   "durationMs": 60526,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 4710
+    },
+    {
+     "segment": 1,
+     "startMs": 4920,
+     "endMs": 10420
+    },
+    {
+     "segment": 2,
+     "startMs": 10720,
+     "endMs": 16080
+    },
+    {
+     "segment": 3,
+     "startMs": 16310,
+     "endMs": 18960
+    },
+    {
+     "segment": 4,
+     "startMs": 19180,
+     "endMs": 21750
+    },
+    {
+     "segment": 5,
+     "startMs": 22050,
+     "endMs": 25780
+    },
+    {
+     "segment": 6,
+     "startMs": 25970,
+     "endMs": 28020
+    },
+    {
+     "segment": 7,
+     "startMs": 28210,
+     "endMs": 30380
+    },
+    {
+     "segment": 8,
+     "startMs": 30520,
+     "endMs": 33250
+    },
+    {
+     "segment": 9,
+     "startMs": 33670,
+     "endMs": 39580
+    },
+    {
+     "segment": 10,
+     "startMs": 39610,
+     "endMs": 43230
+    },
+    {
+     "segment": 11,
+     "startMs": 43480,
+     "endMs": 48290
+    },
+    {
+     "segment": 12,
+     "startMs": 48480,
+     "endMs": 55160
+    },
+    {
+     "segment": 13,
+     "startMs": 55400,
+     "endMs": 60460
+    }
+   ]
+  },
+  "5": {
+   "file": "audio/hadith/05.mp3",
+   "durationMs": 13558,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 5030
+    },
+    {
+     "segment": 1,
+     "startMs": 5420,
+     "endMs": 8870
+    },
+    {
+     "segment": 2,
+     "startMs": 8990,
+     "endMs": 13550
+    }
+   ]
+  },
+  "6": {
+   "file": "audio/hadith/06.mp3",
+   "durationMs": 52689,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 4970
+    },
+    {
+     "segment": 1,
+     "startMs": 5370,
+     "endMs": 11720
+    },
+    {
+     "segment": 2,
+     "startMs": 12020,
+     "endMs": 14180
+    },
+    {
+     "segment": 3,
+     "startMs": 14490,
+     "endMs": 17340
+    },
+    {
+     "segment": 4,
+     "startMs": 17360,
+     "endMs": 20150
+    },
+    {
+     "segment": 5,
+     "startMs": 20530,
+     "endMs": 27260
+    },
+    {
+     "segment": 6,
+     "startMs": 27370,
+     "endMs": 31600
+    },
+    {
+     "segment": 7,
+     "startMs": 31670,
+     "endMs": 37010
+    },
+    {
+     "segment": 8,
+     "startMs": 37340,
+     "endMs": 37940
+    },
+    {
+     "segment": 9,
+     "startMs": 38000,
+     "endMs": 40350
+    },
+    {
+     "segment": 10,
+     "startMs": 40770,
+     "endMs": 46610
+    },
+    {
+     "segment": 11,
+     "startMs": 46990,
+     "endMs": 50230
+    },
+    {
+     "segment": 12,
+     "startMs": 50600,
+     "endMs": 52480
+    }
+   ]
+  },
+  "7": {
+   "file": "audio/hadith/07.mp3",
+   "durationMs": 19801,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 9730
+    },
+    {
+     "segment": 1,
+     "startMs": 10300,
+     "endMs": 11810
+    },
+    {
+     "segment": 2,
+     "startMs": 12230,
+     "endMs": 13990
+    },
+    {
+     "segment": 3,
+     "startMs": 14220,
+     "endMs": 19801
+    }
+   ]
+  },
+  "8": {
+   "file": "audio/hadith/08.mp3",
+   "durationMs": 27246,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 2390
+    },
+    {
+     "segment": 1,
+     "startMs": 2430,
+     "endMs": 6040
+    },
+    {
+     "segment": 2,
+     "startMs": 6220,
+     "endMs": 12030
+    },
+    {
+     "segment": 3,
+     "startMs": 12040,
+     "endMs": 14570
+    },
+    {
+     "segment": 4,
+     "startMs": 14690,
+     "endMs": 17590
+    },
+    {
+     "segment": 5,
+     "startMs": 17810,
+     "endMs": 24440
+    },
+    {
+     "segment": 6,
+     "startMs": 24530,
+     "endMs": 27200
+    }
+   ]
+  },
+  "9": {
+   "file": "audio/hadith/09.mp3",
+   "durationMs": 22361,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 4550
+    },
+    {
+     "segment": 1,
+     "startMs": 4850,
+     "endMs": 8700
+    },
+    {
+     "segment": 2,
+     "startMs": 9000,
+     "endMs": 11570
+    },
+    {
+     "segment": 3,
+     "startMs": 11800,
+     "endMs": 15390
+    },
+    {
+     "segment": 4,
+     "startMs": 15690,
+     "endMs": 22361
+    }
+   ]
+  },
+  "10": {
+   "file": "audio/hadith/10.mp3",
+   "durationMs": 45949,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 2930
+    },
+    {
+     "segment": 1,
+     "startMs": 3190,
+     "endMs": 8400
+    },
+    {
+     "segment": 2,
+     "startMs": 8400,
+     "endMs": 10680
+    },
+    {
+     "segment": 3,
+     "startMs": 10960,
+     "endMs": 16770
+    },
+    {
+     "segment": 4,
+     "startMs": 16840,
+     "endMs": 21880
+    },
+    {
+     "segment": 5,
+     "startMs": 22100,
+     "endMs": 28770
+    },
+    {
+     "segment": 6,
+     "startMs": 29050,
+     "endMs": 36000
+    },
+    {
+     "segment": 7,
+     "startMs": 36000,
+     "endMs": 36980
+    },
+    {
+     "segment": 8,
+     "startMs": 37090,
+     "endMs": 40430
+    },
+    {
+     "segment": 9,
+     "startMs": 40470,
+     "endMs": 43890
+    },
+    {
+     "segment": 10,
+     "startMs": 44080,
+     "endMs": 45820
+    }
+   ]
+  },
+  "11": {
+   "file": "audio/hadith/11.mp3",
+   "durationMs": 17319,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 9590
+    },
+    {
+     "segment": 1,
+     "startMs": 9590,
+     "endMs": 10190
+    },
+    {
+     "segment": 2,
+     "startMs": 10380,
+     "endMs": 13820
+    },
+    {
+     "segment": 3,
+     "startMs": 13910,
+     "endMs": 17280
+    }
+   ]
+  },
+  "12": {
+   "file": "audio/hadith/12.mp3",
+   "durationMs": 10841,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 2910
+    },
+    {
+     "segment": 1,
+     "startMs": 3370,
+     "endMs": 6570
+    },
+    {
+     "segment": 2,
+     "startMs": 6840,
+     "endMs": 10750
+    }
+   ]
+  },
+  "13": {
+   "file": "audio/hadith/13.mp3",
+   "durationMs": 16196,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 3700
+    },
+    {
+     "segment": 1,
+     "startMs": 3770,
+     "endMs": 10510
+    },
+    {
+     "segment": 2,
+     "startMs": 10720,
+     "endMs": 16160
+    }
+   ]
+  },
+  "14": {
+   "file": "audio/hadith/14.mp3",
+   "durationMs": 17319,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 3000
+    },
+    {
+     "segment": 1,
+     "startMs": 3420,
+     "endMs": 6490
+    },
+    {
+     "segment": 2,
+     "startMs": 6650,
+     "endMs": 10560
+    },
+    {
+     "segment": 3,
+     "startMs": 11050,
+     "endMs": 14100
+    },
+    {
+     "segment": 4,
+     "startMs": 14290,
+     "endMs": 17300
+    }
+   ]
+  },
+  "15": {
+   "file": "audio/hadith/15.mp3",
+   "durationMs": 21394,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 5950
+    },
+    {
+     "segment": 1,
+     "startMs": 6270,
+     "endMs": 11740
+    },
+    {
+     "segment": 2,
+     "startMs": 12020,
+     "endMs": 16490
+    },
+    {
+     "segment": 3,
+     "startMs": 16760,
+     "endMs": 21360
+    }
+   ]
+  },
+  "16": {
+   "file": "audio/hadith/16.mp3",
+   "durationMs": 14028,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 2300
+    },
+    {
+     "segment": 1,
+     "startMs": 2710,
+     "endMs": 8680
+    },
+    {
+     "segment": 2,
+     "startMs": 8970,
+     "endMs": 9950
+    },
+    {
+     "segment": 3,
+     "startMs": 10220,
+     "endMs": 14028
+    }
+   ]
+  },
+  "17": {
+   "file": "audio/hadith/17.mp3",
+   "durationMs": 20924,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 6990
+    },
+    {
+     "segment": 1,
+     "startMs": 7320,
+     "endMs": 10780
+    },
+    {
+     "segment": 2,
+     "startMs": 11030,
+     "endMs": 13850
+    },
+    {
+     "segment": 3,
+     "startMs": 14000,
+     "endMs": 16820
+    },
+    {
+     "segment": 4,
+     "startMs": 16960,
+     "endMs": 20830
+    }
+   ]
+  },
+  "18": {
+   "file": "audio/hadith/18.mp3",
+   "durationMs": 18442,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 2420
+    },
+    {
+     "segment": 1,
+     "startMs": 2420,
+     "endMs": 6390
+    },
+    {
+     "segment": 2,
+     "startMs": 6480,
+     "endMs": 9820
+    },
+    {
+     "segment": 3,
+     "startMs": 10050,
+     "endMs": 12440
+    },
+    {
+     "segment": 4,
+     "startMs": 12630,
+     "endMs": 15570
+    },
+    {
+     "segment": 5,
+     "startMs": 15730,
+     "endMs": 18442
+    }
+   ]
+  },
+  "19": {
+   "file": "audio/hadith/19.mp3",
+   "durationMs": 43233,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 3470
+    },
+    {
+     "segment": 1,
+     "startMs": 3810,
+     "endMs": 8510
+    },
+    {
+     "segment": 2,
+     "startMs": 8880,
+     "endMs": 9770
+    },
+    {
+     "segment": 3,
+     "startMs": 10030,
+     "endMs": 12160
+    },
+    {
+     "segment": 4,
+     "startMs": 12470,
+     "endMs": 14390
+    },
+    {
+     "segment": 5,
+     "startMs": 14640,
+     "endMs": 17280
+    },
+    {
+     "segment": 6,
+     "startMs": 17640,
+     "endMs": 20080
+    },
+    {
+     "segment": 7,
+     "startMs": 20320,
+     "endMs": 23110
+    },
+    {
+     "segment": 8,
+     "startMs": 23410,
+     "endMs": 27830
+    },
+    {
+     "segment": 9,
+     "startMs": 27930,
+     "endMs": 31980
+    },
+    {
+     "segment": 10,
+     "startMs": 32240,
+     "endMs": 35230
+    },
+    {
+     "segment": 11,
+     "startMs": 35290,
+     "endMs": 39580
+    },
+    {
+     "segment": 12,
+     "startMs": 39840,
+     "endMs": 42970
+    }
+   ]
+  },
+  "20": {
+   "file": "audio/hadith/20.mp3",
+   "durationMs": 17006,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 5980
+    },
+    {
+     "segment": 1,
+     "startMs": 6210,
+     "endMs": 9380
+    },
+    {
+     "segment": 2,
+     "startMs": 9570,
+     "endMs": 13670
+    },
+    {
+     "segment": 3,
+     "startMs": 13860,
+     "endMs": 17006
+    }
+   ]
+  },
+  "21": {
+   "file": "audio/hadith/21.mp3",
+   "durationMs": 18678,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 1990
+    },
+    {
+     "segment": 1,
+     "startMs": 2340,
+     "endMs": 7670
+    },
+    {
+     "segment": 2,
+     "startMs": 8030,
+     "endMs": 9150
+    },
+    {
+     "segment": 3,
+     "startMs": 9430,
+     "endMs": 14680
+    },
+    {
+     "segment": 4,
+     "startMs": 14950,
+     "endMs": 18600
+    }
+   ]
+  },
+  "22": {
+   "file": "audio/hadith/22.mp3",
+   "durationMs": 23066,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 5160
+    },
+    {
+     "segment": 1,
+     "startMs": 5580,
+     "endMs": 10190
+    },
+    {
+     "segment": 2,
+     "startMs": 10400,
+     "endMs": 14390
+    },
+    {
+     "segment": 3,
+     "startMs": 14460,
+     "endMs": 17410
+    },
+    {
+     "segment": 4,
+     "startMs": 17540,
+     "endMs": 21040
+    },
+    {
+     "segment": 5,
+     "startMs": 21380,
+     "endMs": 23050
+    }
+   ]
+  },
+  "23": {
+   "file": "audio/hadith/23.mp3",
+   "durationMs": 36676,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 5220
+    },
+    {
+     "segment": 1,
+     "startMs": 5500,
+     "endMs": 9900
+    },
+    {
+     "segment": 2,
+     "startMs": 9900,
+     "endMs": 11100
+    },
+    {
+     "segment": 3,
+     "startMs": 11330,
+     "endMs": 14290
+    },
+    {
+     "segment": 4,
+     "startMs": 14530,
+     "endMs": 18790
+    },
+    {
+     "segment": 5,
+     "startMs": 18950,
+     "endMs": 23330
+    },
+    {
+     "segment": 6,
+     "startMs": 23650,
+     "endMs": 27230
+    },
+    {
+     "segment": 7,
+     "startMs": 27470,
+     "endMs": 30510
+    },
+    {
+     "segment": 8,
+     "startMs": 30710,
+     "endMs": 32260
+    },
+    {
+     "segment": 9,
+     "startMs": 32460,
+     "endMs": 36676
+    }
+   ]
+  },
+  "24": {
+   "file": "audio/hadith/24.mp3",
+   "durationMs": 113789,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 6478,
+     "estimated": true
+    },
+    {
+     "segment": 1,
+     "startMs": 6478,
+     "endMs": 10060
+    },
+    {
+     "segment": 2,
+     "startMs": 10240,
+     "endMs": 11430
+    },
+    {
+     "segment": 3,
+     "startMs": 11590,
+     "endMs": 16950
+    },
+    {
+     "segment": 4,
+     "startMs": 17150,
+     "endMs": 18450
+    },
+    {
+     "segment": 5,
+     "startMs": 18760,
+     "endMs": 19890
+    },
+    {
+     "segment": 6,
+     "startMs": 20070,
+     "endMs": 25160
+    },
+    {
+     "segment": 7,
+     "startMs": 25480,
+     "endMs": 26630
+    },
+    {
+     "segment": 8,
+     "startMs": 26780,
+     "endMs": 29790
+    },
+    {
+     "segment": 9,
+     "startMs": 30000,
+     "endMs": 33680
+    },
+    {
+     "segment": 10,
+     "startMs": 33820,
+     "endMs": 36650
+    },
+    {
+     "segment": 11,
+     "startMs": 36840,
+     "endMs": 40310
+    },
+    {
+     "segment": 12,
+     "startMs": 40470,
+     "endMs": 43280
+    },
+    {
+     "segment": 13,
+     "startMs": 43430,
+     "endMs": 46020
+    },
+    {
+     "segment": 14,
+     "startMs": 46160,
+     "endMs": 50080
+    },
+    {
+     "segment": 15,
+     "startMs": 50210,
+     "endMs": 53380
+    },
+    {
+     "segment": 16,
+     "startMs": 53480,
+     "endMs": 56430
+    },
+    {
+     "segment": 17,
+     "startMs": 56740,
+     "endMs": 62340
+    },
+    {
+     "segment": 18,
+     "startMs": 62360,
+     "endMs": 66080
+    },
+    {
+     "segment": 19,
+     "startMs": 66120,
+     "endMs": 68750
+    },
+    {
+     "segment": 20,
+     "startMs": 69060,
+     "endMs": 74660
+    },
+    {
+     "segment": 21,
+     "startMs": 74670,
+     "endMs": 78420
+    },
+    {
+     "segment": 22,
+     "startMs": 78460,
+     "endMs": 81230
+    },
+    {
+     "segment": 23,
+     "startMs": 81540,
+     "endMs": 84970,
+     "estimated": true
+    },
+    {
+     "segment": 24,
+     "startMs": 84970,
+     "endMs": 89190
+    },
+    {
+     "segment": 25,
+     "startMs": 89310,
+     "endMs": 93120
+    },
+    {
+     "segment": 26,
+     "startMs": 93270,
+     "endMs": 95630
+    },
+    {
+     "segment": 27,
+     "startMs": 95640,
+     "endMs": 99280
+    },
+    {
+     "segment": 28,
+     "startMs": 99690,
+     "endMs": 104060
+    },
+    {
+     "segment": 29,
+     "startMs": 104180,
+     "endMs": 106220
+    },
+    {
+     "segment": 30,
+     "startMs": 106390,
+     "endMs": 109250
+    },
+    {
+     "segment": 31,
+     "startMs": 109410,
+     "endMs": 113690
+    }
+   ]
+  },
+  "25": {
+   "file": "audio/hadith/25.mp3",
+   "durationMs": 56999,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 2670
+    },
+    {
+     "segment": 1,
+     "startMs": 2730,
+     "endMs": 9470
+    },
+    {
+     "segment": 2,
+     "startMs": 9640,
+     "endMs": 14950
+    },
+    {
+     "segment": 3,
+     "startMs": 15010,
+     "endMs": 16800
+    },
+    {
+     "segment": 4,
+     "startMs": 16880,
+     "endMs": 19410
+    },
+    {
+     "segment": 5,
+     "startMs": 19750,
+     "endMs": 23990
+    },
+    {
+     "segment": 6,
+     "startMs": 24130,
+     "endMs": 26730
+    },
+    {
+     "segment": 7,
+     "startMs": 26870,
+     "endMs": 29030
+    },
+    {
+     "segment": 8,
+     "startMs": 29180,
+     "endMs": 31430
+    },
+    {
+     "segment": 9,
+     "startMs": 31570,
+     "endMs": 33810
+    },
+    {
+     "segment": 10,
+     "startMs": 33960,
+     "endMs": 34994,
+     "estimated": true
+    },
+    {
+     "segment": 11,
+     "startMs": 34994,
+     "endMs": 36210
+    },
+    {
+     "segment": 12,
+     "startMs": 36330,
+     "endMs": 38620
+    },
+    {
+     "segment": 13,
+     "startMs": 38770,
+     "endMs": 41140
+    },
+    {
+     "segment": 14,
+     "startMs": 41500,
+     "endMs": 47340
+    },
+    {
+     "segment": 15,
+     "startMs": 47670,
+     "endMs": 52370
+    },
+    {
+     "segment": 16,
+     "startMs": 52620,
+     "endMs": 55360
+    },
+    {
+     "segment": 17,
+     "startMs": 55460,
+     "endMs": 56860
+    }
+   ]
+  },
+  "26": {
+   "file": "audio/hadith/26.mp3",
+   "durationMs": 32601,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 2990
+    },
+    {
+     "segment": 1,
+     "startMs": 3260,
+     "endMs": 6410
+    },
+    {
+     "segment": 2,
+     "startMs": 6700,
+     "endMs": 9920
+    },
+    {
+     "segment": 3,
+     "startMs": 10220,
+     "endMs": 14760
+    },
+    {
+     "segment": 4,
+     "startMs": 15170,
+     "endMs": 19000
+    },
+    {
+     "segment": 5,
+     "startMs": 19030,
+     "endMs": 22300
+    },
+    {
+     "segment": 6,
+     "startMs": 22610,
+     "endMs": 24950
+    },
+    {
+     "segment": 7,
+     "startMs": 25250,
+     "endMs": 29040
+    },
+    {
+     "segment": 8,
+     "startMs": 29330,
+     "endMs": 32530
+    }
+   ]
+  },
+  "27": {
+   "file": "audio/hadith/27.mp3",
+   "durationMs": 39628,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 6210
+    },
+    {
+     "segment": 1,
+     "startMs": 6430,
+     "endMs": 8330
+    },
+    {
+     "segment": 2,
+     "startMs": 8490,
+     "endMs": 11140
+    },
+    {
+     "segment": 3,
+     "startMs": 11280,
+     "endMs": 14010
+    },
+    {
+     "segment": 5,
+     "startMs": 14290,
+     "endMs": 17820
+    },
+    {
+     "segment": 6,
+     "startMs": 18020,
+     "endMs": 21870
+    },
+    {
+     "segment": 7,
+     "startMs": 22050,
+     "endMs": 23760
+    },
+    {
+     "segment": 8,
+     "startMs": 24060,
+     "endMs": 25330
+    },
+    {
+     "segment": 9,
+     "startMs": 25620,
+     "endMs": 30820
+    },
+    {
+     "segment": 10,
+     "startMs": 30850,
+     "endMs": 32590
+    },
+    {
+     "segment": 11,
+     "startMs": 32850,
+     "endMs": 36680
+    },
+    {
+     "segment": 12,
+     "startMs": 36850,
+     "endMs": 39628
+    }
+   ]
+  },
+  "28": {
+   "file": "audio/hadith/28.mp3",
+   "durationMs": 42762,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 4600
+    },
+    {
+     "segment": 1,
+     "startMs": 4900,
+     "endMs": 11130
+    },
+    {
+     "segment": 2,
+     "startMs": 11320,
+     "endMs": 13060
+    },
+    {
+     "segment": 3,
+     "startMs": 13440,
+     "endMs": 15660
+    },
+    {
+     "segment": 4,
+     "startMs": 15860,
+     "endMs": 19080
+    },
+    {
+     "segment": 5,
+     "startMs": 19400,
+     "endMs": 20000
+    },
+    {
+     "segment": 6,
+     "startMs": 20250,
+     "endMs": 26460
+    },
+    {
+     "segment": 7,
+     "startMs": 26550,
+     "endMs": 30620
+    },
+    {
+     "segment": 8,
+     "startMs": 30870,
+     "endMs": 35340
+    },
+    {
+     "segment": 9,
+     "startMs": 35540,
+     "endMs": 37450
+    },
+    {
+     "segment": 10,
+     "startMs": 37820,
+     "endMs": 40070
+    },
+    {
+     "segment": 11,
+     "startMs": 40390,
+     "endMs": 42690
+    }
+   ]
+  },
+  "29": {
+   "file": "audio/hadith/29.mp3",
+   "durationMs": 85708,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 3250
+    },
+    {
+     "segment": 1,
+     "startMs": 3590,
+     "endMs": 5480
+    },
+    {
+     "segment": 2,
+     "startMs": 5700,
+     "endMs": 11070
+    },
+    {
+     "segment": 3,
+     "startMs": 11240,
+     "endMs": 13100
+    },
+    {
+     "segment": 4,
+     "startMs": 13300,
+     "endMs": 17020
+    },
+    {
+     "segment": 5,
+     "startMs": 17360,
+     "endMs": 20240
+    },
+    {
+     "segment": 6,
+     "startMs": 20430,
+     "endMs": 23390
+    },
+    {
+     "segment": 7,
+     "startMs": 23530,
+     "endMs": 26610
+    },
+    {
+     "segment": 8,
+     "startMs": 26900,
+     "endMs": 30390
+    },
+    {
+     "segment": 9,
+     "startMs": 30640,
+     "endMs": 36170
+    },
+    {
+     "segment": 10,
+     "startMs": 36420,
+     "endMs": 40010
+    },
+    {
+     "segment": 11,
+     "startMs": 40150,
+     "endMs": 45820
+    },
+    {
+     "segment": 12,
+     "startMs": 45960,
+     "endMs": 51160
+    },
+    {
+     "segment": 13,
+     "startMs": 51240,
+     "endMs": 53430
+    },
+    {
+     "segment": 14,
+     "startMs": 53610,
+     "endMs": 57000
+    },
+    {
+     "segment": 15,
+     "startMs": 57000,
+     "endMs": 60500
+    },
+    {
+     "segment": 16,
+     "startMs": 60970,
+     "endMs": 64690
+    },
+    {
+     "segment": 17,
+     "startMs": 65010,
+     "endMs": 67260
+    },
+    {
+     "segment": 18,
+     "startMs": 67520,
+     "endMs": 69640
+    },
+    {
+     "segment": 19,
+     "startMs": 69790,
+     "endMs": 71240
+    },
+    {
+     "segment": 20,
+     "startMs": 71530,
+     "endMs": 76130
+    },
+    {
+     "segment": 21,
+     "startMs": 76440,
+     "endMs": 81540
+    },
+    {
+     "segment": 22,
+     "startMs": 81610,
+     "endMs": 85708
+    }
+   ]
+  },
+  "30": {
+   "file": "audio/hadith/30.mp3",
+   "durationMs": 24529,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 4820
+    },
+    {
+     "segment": 1,
+     "startMs": 4890,
+     "endMs": 8350
+    },
+    {
+     "segment": 2,
+     "startMs": 8590,
+     "endMs": 12920
+    },
+    {
+     "segment": 3,
+     "startMs": 13030,
+     "endMs": 15880
+    },
+    {
+     "segment": 4,
+     "startMs": 15990,
+     "endMs": 19000
+    },
+    {
+     "segment": 5,
+     "startMs": 19110,
+     "endMs": 24529
+    }
+   ]
+  },
+  "31": {
+   "file": "audio/hadith/31.mp3",
+   "durationMs": 24111,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 4890
+    },
+    {
+     "segment": 1,
+     "startMs": 5510,
+     "endMs": 9600
+    },
+    {
+     "segment": 2,
+     "startMs": 9930,
+     "endMs": 11050
+    },
+    {
+     "segment": 3,
+     "startMs": 11310,
+     "endMs": 16550
+    },
+    {
+     "segment": 4,
+     "startMs": 16960,
+     "endMs": 20410
+    },
+    {
+     "segment": 5,
+     "startMs": 20660,
+     "endMs": 24110
+    }
+   ]
+  },
+  "32": {
+   "file": "audio/hadith/32.mp3",
+   "durationMs": 11311,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 4880
+    },
+    {
+     "segment": 1,
+     "startMs": 5120,
+     "endMs": 8580
+    },
+    {
+     "segment": 2,
+     "startMs": 8820,
+     "endMs": 11180
+    }
+   ]
+  },
+  "33": {
+   "file": "audio/hadith/33.mp3",
+   "durationMs": 17084,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 6220
+    },
+    {
+     "segment": 1,
+     "startMs": 6590,
+     "endMs": 12350
+    },
+    {
+     "segment": 2,
+     "startMs": 12610,
+     "endMs": 14840
+    },
+    {
+     "segment": 3,
+     "startMs": 14990,
+     "endMs": 17020
+    }
+   ]
+  },
+  "34": {
+   "file": "audio/hadith/34.mp3",
+   "durationMs": 19566,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 7820
+    },
+    {
+     "segment": 1,
+     "startMs": 8100,
+     "endMs": 11620
+    },
+    {
+     "segment": 2,
+     "startMs": 11950,
+     "endMs": 14230
+    },
+    {
+     "segment": 3,
+     "startMs": 14480,
+     "endMs": 16790
+    },
+    {
+     "segment": 4,
+     "startMs": 17110,
+     "endMs": 19540
+    }
+   ]
+  },
+  "35": {
+   "file": "audio/hadith/35.mp3",
+   "durationMs": 40594,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 2960
+    },
+    {
+     "segment": 1,
+     "startMs": 3340,
+     "endMs": 7910
+    },
+    {
+     "segment": 2,
+     "startMs": 8050,
+     "endMs": 9550
+    },
+    {
+     "segment": 3,
+     "startMs": 9630,
+     "endMs": 12750
+    },
+    {
+     "segment": 4,
+     "startMs": 12960,
+     "endMs": 15810
+    },
+    {
+     "segment": 5,
+     "startMs": 16030,
+     "endMs": 18670
+    },
+    {
+     "segment": 6,
+     "startMs": 18910,
+     "endMs": 22040
+    },
+    {
+     "segment": 7,
+     "startMs": 22220,
+     "endMs": 23420
+    },
+    {
+     "segment": 8,
+     "startMs": 23570,
+     "endMs": 26130
+    },
+    {
+     "segment": 9,
+     "startMs": 26420,
+     "endMs": 31010
+    },
+    {
+     "segment": 10,
+     "startMs": 31180,
+     "endMs": 34940
+    },
+    {
+     "segment": 11,
+     "startMs": 35120,
+     "endMs": 37690
+    },
+    {
+     "segment": 12,
+     "startMs": 37850,
+     "endMs": 40510
+    }
+   ]
+  },
+  "36": {
+   "file": "audio/hadith/36.mp3",
+   "durationMs": 58593,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 5610
+    },
+    {
+     "segment": 1,
+     "startMs": 6080,
+     "endMs": 9840
+    },
+    {
+     "segment": 2,
+     "startMs": 10020,
+     "endMs": 14110
+    },
+    {
+     "segment": 3,
+     "startMs": 14560,
+     "endMs": 16560
+    },
+    {
+     "segment": 4,
+     "startMs": 16680,
+     "endMs": 19850
+    },
+    {
+     "segment": 5,
+     "startMs": 20280,
+     "endMs": 24630
+    },
+    {
+     "segment": 6,
+     "startMs": 24980,
+     "endMs": 29160
+    },
+    {
+     "segment": 7,
+     "startMs": 29720,
+     "endMs": 32950
+    },
+    {
+     "segment": 8,
+     "startMs": 33060,
+     "endMs": 36450
+    },
+    {
+     "segment": 9,
+     "startMs": 36920,
+     "endMs": 41950
+    },
+    {
+     "segment": 10,
+     "startMs": 42040,
+     "endMs": 44550
+    },
+    {
+     "segment": 11,
+     "startMs": 44730,
+     "endMs": 47320
+    },
+    {
+     "segment": 12,
+     "startMs": 47470,
+     "endMs": 51260
+    },
+    {
+     "segment": 13,
+     "startMs": 51460,
+     "endMs": 53940
+    },
+    {
+     "segment": 14,
+     "startMs": 54330,
+     "endMs": 58510
+    }
+   ]
+  },
+  "37": {
+   "file": "audio/hadith/37.mp3",
+   "durationMs": 40438,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 5602,
+     "estimated": true
+    },
+    {
+     "segment": 1,
+     "startMs": 5602,
+     "endMs": 8740
+    },
+    {
+     "segment": 2,
+     "startMs": 8790,
+     "endMs": 9410
+    },
+    {
+     "segment": 3,
+     "startMs": 9630,
+     "endMs": 14590
+    },
+    {
+     "segment": 4,
+     "startMs": 14590,
+     "endMs": 14790
+    },
+    {
+     "segment": 5,
+     "startMs": 15090,
+     "endMs": 21270
+    },
+    {
+     "segment": 6,
+     "startMs": 21510,
+     "endMs": 23590
+    },
+    {
+     "segment": 7,
+     "startMs": 23630,
+     "endMs": 27960
+    },
+    {
+     "segment": 8,
+     "startMs": 28120,
+     "endMs": 29750
+    },
+    {
+     "segment": 9,
+     "startMs": 29960,
+     "endMs": 35730
+    },
+    {
+     "segment": 10,
+     "startMs": 35870,
+     "endMs": 40438
+    }
+   ]
+  },
+  "38": {
+   "file": "audio/hadith/38.mp3",
+   "durationMs": 42031,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 3020
+    },
+    {
+     "segment": 1,
+     "startMs": 3150,
+     "endMs": 8590
+    },
+    {
+     "segment": 2,
+     "startMs": 8810,
+     "endMs": 10770
+    },
+    {
+     "segment": 3,
+     "startMs": 10770,
+     "endMs": 12840
+    },
+    {
+     "segment": 4,
+     "startMs": 13160,
+     "endMs": 18930
+    },
+    {
+     "segment": 5,
+     "startMs": 19300,
+     "endMs": 24330
+    },
+    {
+     "segment": 6,
+     "startMs": 24650,
+     "endMs": 28520
+    },
+    {
+     "segment": 7,
+     "startMs": 28850,
+     "endMs": 31010
+    },
+    {
+     "segment": 8,
+     "startMs": 31330,
+     "endMs": 33570
+    },
+    {
+     "segment": 9,
+     "startMs": 33820,
+     "endMs": 36180
+    },
+    {
+     "segment": 10,
+     "startMs": 36440,
+     "endMs": 38890
+    },
+    {
+     "segment": 11,
+     "startMs": 39190,
+     "endMs": 42010
+    }
+   ]
+  },
+  "39": {
+   "file": "audio/hadith/39.mp3",
+   "durationMs": 13244,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 6350
+    },
+    {
+     "segment": 1,
+     "startMs": 6680,
+     "endMs": 13080
+    }
+   ]
+  },
+  "40": {
+   "file": "audio/hadith/40.mp3",
+   "durationMs": 12591,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 2790
+    },
+    {
+     "segment": 1,
+     "startMs": 3010,
+     "endMs": 7900
+    },
+    {
+     "segment": 2,
+     "startMs": 8190,
+     "endMs": 12591
+    }
+   ]
+  },
+  "41": {
+   "file": "audio/hadith/41.mp3",
+   "durationMs": 14106,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 5320
+    },
+    {
+     "segment": 1,
+     "startMs": 5730,
+     "endMs": 8740
+    },
+    {
+     "segment": 2,
+     "startMs": 8890,
+     "endMs": 14020
+    }
+   ]
+  },
+  "42": {
+   "file": "audio/hadith/42.mp3",
+   "durationMs": 35396,
+   "timestamps": [
+    {
+     "segment": 0,
+     "startMs": 0,
+     "endMs": 3160
+    },
+    {
+     "segment": 1,
+     "startMs": 3460,
+     "endMs": 7350
+    },
+    {
+     "segment": 2,
+     "startMs": 7590,
+     "endMs": 9210
+    },
+    {
+     "segment": 3,
+     "startMs": 9380,
+     "endMs": 10670
+    },
+    {
+     "segment": 4,
+     "startMs": 10830,
+     "endMs": 13660
+    },
+    {
+     "segment": 5,
+     "startMs": 13690,
+     "endMs": 17460
+    },
+    {
+     "segment": 6,
+     "startMs": 17680,
+     "endMs": 18910
+    },
+    {
+     "segment": 7,
+     "startMs": 19040,
+     "endMs": 24590
+    },
+    {
+     "segment": 8,
+     "startMs": 24800,
+     "endMs": 26020
+    },
+    {
+     "segment": 9,
+     "startMs": 26160,
+     "endMs": 29720
+    },
+    {
+     "segment": 10,
+     "startMs": 29750,
+     "endMs": 35320
+    }
+   ]
+  }
+ }
+}

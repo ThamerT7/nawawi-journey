@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+*.tsbuildinfo
+.env
+.env.*
+
+# raw recording takes: the published copies live in public/audio
+data-src/**/*.mp3
+# third-party material kept locally for checking only (a printed edition and a saved web page)
+data-src/raw/alqasim/
+data-src/raw/vocalized/

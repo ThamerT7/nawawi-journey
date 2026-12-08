@@ -1,0 +1,680 @@
+[
+ {
+  "n": 1,
+  "merged": 7,
+  "conflicts": [
+   {
+    "part": 0,
+    "word": 6,
+    "base": "بْنِ",
+    "reference": "بْنَ"
+   }
+  ],
+  "open": [
+   {
+    "part": 2,
+    "word": 7,
+    "text": "بنُ"
+   },
+   {
+    "part": 2,
+    "word": 8,
+    "text": "إِسْمَاعِيل"
+   },
+   {
+    "part": 2,
+    "word": 9,
+    "text": "بن"
+   },
+   {
+    "part": 2,
+    "word": 10,
+    "text": "إِبْرَاهِيم"
+   },
+   {
+    "part": 2,
+    "word": 11,
+    "text": "بن"
+   },
+   {
+    "part": 2,
+    "word": 12,
+    "text": "الْمُغِيرَة"
+   },
+   {
+    "part": 2,
+    "word": 13,
+    "text": "بن"
+   },
+   {
+    "part": 2,
+    "word": 17,
+    "text": "(رقم:"
+   },
+   {
+    "part": 2,
+    "word": 22,
+    "text": "بنُ"
+   },
+   {
+    "part": 2,
+    "word": 23,
+    "text": "الْحَجَّاج"
+   },
+   {
+    "part": 2,
+    "word": 24,
+    "text": "بن"
+   },
+   {
+    "part": 2,
+    "word": 25,
+    "text": "مُسْلِم"
+   },
+   {
+    "part": 2,
+    "word": 28,
+    "text": "(رقم:"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "merged": 18,
+  "conflicts": [],
+  "open": []
+ },
+ {
+  "n": 3,
+  "merged": 3,
+  "conflicts": [
+   {
+    "part": 0,
+    "word": 15,
+    "base": "رَسُولَ",
+    "reference": "رَسُولُ"
+   }
+  ],
+  "open": []
+ },
+ {
+  "n": 4,
+  "merged": 7,
+  "conflicts": [
+   {
+    "part": 1,
+    "word": 50,
+    "base": "يَكُونُ",
+    "reference": "يَكُونَ"
+   },
+   {
+    "part": 1,
+    "word": 71,
+    "base": "يَكُونُ",
+    "reference": "يَكُونَ"
+   }
+  ],
+  "open": []
+ },
+ {
+  "n": 5,
+  "merged": 1,
+  "conflicts": [],
+  "open": []
+ },
+ {
+  "n": 6,
+  "merged": 6,
+  "conflicts": [
+   {
+    "part": 0,
+    "word": 0,
+    "base": "عَنْ",
+    "reference": "عَنِ"
+   }
+  ],
+  "open": []
+ },
+ {
+  "n": 7,
+  "merged": 0,
+  "conflicts": [],
+  "open": []
+ },
+ {
+  "n": 8,
+  "merged": 3,
+  "conflicts": [
+   {
+    "part": 0,
+    "word": 7,
+    "base": "رَسُولَ",
+    "reference": "رَسُولُ"
+   }
+  ],
+  "open": []
+ },
+ {
+  "n": 9,
+  "merged": 1,
+  "conflicts": [],
+  "open": []
+ },
+ {
+  "n": 10,
+  "merged": 4,
+  "conflicts": [],
+  "open": []
+ },
+ {
+  "n": 11,
+  "merged": 3,
+  "conflicts": [],
+  "open": [
+   {
+    "part": 2,
+    "word": 2,
+    "text": "(رقم:"
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "merged": 1,
+  "conflicts": [],
+  "open": [
+   {
+    "part": 2,
+    "word": 4,
+    "text": "(رقم:"
+   },
+   {
+    "part": 2,
+    "word": 6,
+    "text": "ابن"
+   },
+   {
+    "part": 2,
+    "word": 7,
+    "text": "ماجه"
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "merged": 1,
+  "conflicts": [],
+  "open": [
+   {
+    "part": 2,
+    "word": 2,
+    "text": "(رقم:"
+   },
+   {
+    "part": 2,
+    "word": 5,
+    "text": "(رقم:"
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "merged": 1,
+  "conflicts": [],
+  "open": []
+ },
+ {
+  "n": 15,
+  "merged": 0,
+  "conflicts": [
+   {
+    "part": 0,
+    "word": 7,
+    "base": "رَسُولَ",
+    "reference": "رَسُولِ"
+   }
+  ],
+  "open": []
+ },
+ {
+  "n": 16,
+  "merged": 0,
+  "conflicts": [],
+  "open": []
+ },
+ {
+  "n": 17,
+  "merged": 1,
+  "conflicts": [],
+  "open": []
+ },
+ {
+  "n": 18,
+  "merged": 3,
+  "conflicts": [],
+  "open": [
+   {
+    "part": 2,
+    "word": 2,
+    "text": "(رقم:"
+   }
+  ]
+ },
+ {
+  "n": 19,
+  "merged": 31,
+  "conflicts": [
+   {
+    "part": 0,
+    "word": 0,
+    "base": "عَنْ",
+    "reference": "عَنِ"
+   }
+  ],
+  "open": [
+   {
+    "part": 2,
+    "word": 2,
+    "text": "(رقم:"
+   }
+  ]
+ },
+ {
+  "n": 20,
+  "merged": 3,
+  "conflicts": [],
+  "open": [
+   {
+    "part": 0,
+    "word": 5,
+    "text": "عَمْرٍو"
+   }
+  ]
+ },
+ {
+  "n": 21,
+  "merged": 3,
+  "conflicts": [],
+  "open": [
+   {
+    "part": 0,
+    "word": 2,
+    "text": "عَمْرٍو"
+   }
+  ]
+ },
+ {
+  "n": 22,
+  "merged": 6,
+  "conflicts": [
+   {
+    "part": 0,
+    "word": 5,
+    "base": "بْنِ",
+    "reference": "بْنٍِ"
+   }
+  ],
+  "open": []
+ },
+ {
+  "n": 23,
+  "merged": 3,
+  "conflicts": [],
+  "open": []
+ },
+ {
+  "n": 24,
+  "merged": 21,
+  "conflicts": [
+   {
+    "part": 0,
+    "word": 11,
+    "base": "يَرْوِيهِ",
+    "reference": "يَرْوَيِهِ"
+   },
+   {
+    "part": 0,
+    "word": 12,
+    "base": "عَنْ",
+    "reference": "عَنِ"
+   },
+   {
+    "part": 1,
+    "word": 38,
+    "base": "أَكْسُكُمْ.",
+    "reference": "أَكْسِكُمْ"
+   }
+  ],
+  "open": []
+ },
+ {
+  "n": 25,
+  "merged": 2,
+  "conflicts": [
+   {
+    "part": 1,
+    "word": 47,
+    "base": "وَأَمْرٌ",
+    "reference": "وَأَمْرٍ"
+   },
+   {
+    "part": 1,
+    "word": 49,
+    "base": "صَدَقَةٌ،",
+    "reference": "صَدَقَةً"
+   },
+   {
+    "part": 1,
+    "word": 50,
+    "base": "وَنَهْيٌ",
+    "reference": "وَنَهْيٍ"
+   },
+   {
+    "part": 1,
+    "word": 53,
+    "base": "صَدَقَةٌ،",
+    "reference": "صَدَقَةً"
+   },
+   {
+    "part": 1,
+    "word": 57,
+    "base": "صَدَقَةٌ.",
+    "reference": "صَدَقَةً"
+   }
+  ],
+  "open": []
+ },
+ {
+  "n": 26,
+  "merged": 3,
+  "conflicts": [
+   {
+    "part": 1,
+    "word": 30,
+    "base": "وَبِكُلِّ",
+    "reference": "وَبِكُلُّ"
+   }
+  ],
+  "open": []
+ },
+ {
+  "n": 27,
+  "merged": 14,
+  "conflicts": [
+   {
+    "part": 5,
+    "word": 2,
+    "base": "رَوَيْنَاهُ",
+    "reference": "رُوِّيناه"
+   }
+  ],
+  "open": [
+   {
+    "part": 5,
+    "word": 3,
+    "text": "في"
+   },
+   {
+    "part": 5,
+    "word": 9,
+    "text": "(رقم:"
+   }
+  ]
+ },
+ {
+  "n": 28,
+  "merged": 1,
+  "conflicts": [
+   {
+    "part": 0,
+    "word": 0,
+    "base": "عَنْ",
+    "reference": "عَنِ"
+   },
+   {
+    "part": 1,
+    "word": 11,
+    "base": "فَقُلْنَا:",
+    "reference": "فَقَلْنَا"
+   }
+  ],
+  "open": [
+   {
+    "part": 2,
+    "word": 4,
+    "text": "(رقم:"
+   }
+  ]
+ },
+ {
+  "n": 29,
+  "merged": 10,
+  "conflicts": [],
+  "open": [
+   {
+    "part": 2,
+    "word": 2,
+    "text": "(رقم:"
+   }
+  ]
+ },
+ {
+  "n": 30,
+  "merged": 5,
+  "conflicts": [],
+  "open": [
+   {
+    "part": 2,
+    "word": 4,
+    "text": "في"
+   },
+   {
+    "part": 2,
+    "word": 5,
+    "text": "سننه"
+   }
+  ]
+ },
+ {
+  "n": 31,
+  "merged": 6,
+  "conflicts": [],
+  "open": [
+   {
+    "part": 2,
+    "word": 0,
+    "text": "حديث"
+   },
+   {
+    "part": 2,
+    "word": 1,
+    "text": "حسن،"
+   },
+   {
+    "part": 2,
+    "word": 5,
+    "text": "(رقم:"
+   }
+  ]
+ },
+ {
+  "n": 32,
+  "merged": 2,
+  "conflicts": [
+   {
+    "part": 0,
+    "word": 5,
+    "base": "مَالِكِ",
+    "reference": "مَالِكٍ"
+   }
+  ],
+  "open": [
+   {
+    "part": 2,
+    "word": 5,
+    "text": "(راجع"
+   },
+   {
+    "part": 2,
+    "word": 6,
+    "text": "رقم:"
+   },
+   {
+    "part": 2,
+    "word": 9,
+    "text": "(رقم:"
+   },
+   {
+    "part": 2,
+    "word": 19,
+    "text": "عَمْرِو"
+   }
+  ]
+ },
+ {
+  "n": 33,
+  "merged": 2,
+  "conflicts": [],
+  "open": [
+   {
+    "part": 2,
+    "word": 4,
+    "text": "(في"
+   },
+   {
+    "part": 2,
+    "word": 5,
+    "text": "السنن"
+   }
+  ]
+ },
+ {
+  "n": 34,
+  "merged": 2,
+  "conflicts": [],
+  "open": []
+ },
+ {
+  "n": 35,
+  "merged": 3,
+  "conflicts": [],
+  "open": []
+ },
+ {
+  "n": 36,
+  "merged": 10,
+  "conflicts": [],
+  "open": [
+   {
+    "part": 2,
+    "word": 2,
+    "text": "بهذا"
+   },
+   {
+    "part": 2,
+    "word": 3,
+    "text": "اللفظ"
+   }
+  ]
+ },
+ {
+  "n": 37,
+  "merged": 4,
+  "conflicts": [],
+  "open": [
+   {
+    "part": 2,
+    "word": 3,
+    "text": "في"
+   },
+   {
+    "part": 2,
+    "word": 4,
+    "text": "صحيحيهما"
+   },
+   {
+    "part": 2,
+    "word": 5,
+    "text": "بهذه"
+   },
+   {
+    "part": 2,
+    "word": 6,
+    "text": "الحروف"
+   }
+  ]
+ },
+ {
+  "n": 38,
+  "merged": 9,
+  "conflicts": [],
+  "open": []
+ },
+ {
+  "n": 39,
+  "merged": 3,
+  "conflicts": [],
+  "open": [
+   {
+    "part": 2,
+    "word": 5,
+    "text": "(رقم:"
+   },
+   {
+    "part": 2,
+    "word": 8,
+    "text": "(السنن)"
+   }
+  ]
+ },
+ {
+  "n": 40,
+  "merged": 10,
+  "conflicts": [],
+  "open": []
+ },
+ {
+  "n": 41,
+  "merged": 0,
+  "conflicts": [
+   {
+    "part": 0,
+    "word": 6,
+    "base": "عَمْرِو",
+    "reference": "عَمْرٍو"
+   },
+   {
+    "part": 1,
+    "word": 4,
+    "base": "يَكُونَ",
+    "reference": "يَكُونُ"
+   }
+  ],
+  "open": [
+   {
+    "part": 0,
+    "word": 6,
+    "text": "عَمْرِو"
+   }
+  ]
+ },
+ {
+  "n": 42,
+  "merged": 12,
+  "conflicts": [
+   {
+    "part": 0,
+    "word": 1,
+    "base": "أَنَسِ",
+    "reference": "أَنَسٍ"
+   }
+  ],
+  "open": [
+   {
+    "part": 2,
+    "word": 2,
+    "text": "(رقم:"
+   }
+  ]
+ }
+]

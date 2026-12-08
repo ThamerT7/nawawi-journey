@@ -1,0 +1,42 @@
+{
+  "name": "nawawi-journey",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "طريق الأربعين النووية — نموذج تفاعلي لرحلة تعلّم الأربعين النووية للأطفال",
+  "scripts": {
+    "dev": "vite",
+    "build": "node tools/audio-sync.mjs && tsc --noEmit && vite build",
+    "audio:manifest": "node tools/audio-sync.mjs manifest",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "content": "node tools/build-content.mjs",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/baloo-bhaijaan-2": "^5.2.0",
+    "@fontsource-variable/readex-pro": "^5.2.0",
+    "@fontsource/amiri": "^5.2.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.36.0",
+    "idb-keyval": "^6.2.1",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.0",
+    "tailwind-merge": "^3.7.3",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "~5.9.0",
+    "vite": "^7.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+data-src
+# recordings are fetched from the live site during the build (tools/audio-sync.mjs);
+# remove the next line for one upload when recordings are added or changed
+public/audio
